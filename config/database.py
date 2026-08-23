@@ -4,14 +4,14 @@ from mysql.connector import Error
 DB_LIVROS_CONFIG = {
     "host": "localhost",
     "user": "root",
-    "password": "1237",
+    "password": "***************",
     "database": "Wh_livros",
 }
 
 DB_USUARIOS_CONFIG = {
     "host": "localhost",
     "user": "root",
-    "password": "1237",
+    "password": "***************",
     "database": "Wh_livros_usuarios",
 }
 
